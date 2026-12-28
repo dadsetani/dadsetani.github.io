@@ -28,7 +28,7 @@ redirect_from:
     <span class="uc-badge"><span class="uc-dot"></span>Under construction</span>
   </div>
   <p class="uc-title">This website is being completed</p>
-  <p class="uc-text">I am actively building this page. My publications, research projects, and CV will be added here soon — please check back later.</p>
+  <p class="uc-text">I am actively building this page. </p>
   <div class="uc-chips">
     <span class="uc-chip">📄 Publications · coming soon</span>
     <span class="uc-chip">🧪 Projects · coming soon</span>
