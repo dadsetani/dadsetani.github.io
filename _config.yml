@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "black" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Welcome"
 title_separator          : "-"
 name                     : &name "M.K. Dadsetani"
@@ -23,7 +23,7 @@ repository: "dadsetani/dadsetani.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "gitprofile.jfif"
   name             : "M.K. Dadsetani"
   pronouns         :
   bio              : "PhD student in Computer Science at Shahed University. Research interests: algebra, artificial intelligence, and deep learning."
